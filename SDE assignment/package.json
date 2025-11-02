@@ -1,0 +1,14 @@
+{
+  "name": "sde-assignment",
+  "version": "1.0.0",
+  "description": "A simple Node.js project for SDE assignment",
+  "main": "timeinterval.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+ 
+}
